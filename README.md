@@ -15,16 +15,16 @@
 支持 匿名邮箱/USDT 不意味着不被追踪，机场主仍然可以根据 IP 特性行为关联到你。
 | 名称                                         | 均月费      | 备注                     |
 |--------------------------------------------|---:|:------------------------|
-| [xlinkworld](https://zutizi.com/xlinkworld) | 20 | 100G 仅限邀请且购买时注册, 定制客户端, 限个人3设备/团队 |
-| [IPLC.VIP](https://zutizi.com/iplc)         | 40 | 200G 购买时注册, 仅年付, 限制4设备            |
-| [忍者云(限老用户)](https://zutizi.com/renzhe)      | 39 | 100G 自定义邮箱, 限制5设备, 家宽             |
-| [饿饭CC云](https://zutizi.com/efanapi)         | 30 | 100G 限制3设备, 定制客户端, 季付起, 支持U, 可按量  |
-| [花云](https://zutizi.com/huayun)             | 39 | 150G 购买时注册, 限个人, 支持U              |
-| [xipCloud](https://zutizi.com/xipcloud)     | 33 | 100G 购买时注册, 不限设备, 仅年付             |
-| [歪兔YToo](https://zutizi.com/y-too)          | 36 | 200G 购买时注册, 限个人/团队, 支持U           |
-| [MESL Cloud](https://zutizi.com/meslcloud)  | 24 | 100G 限制5设备/团队, 可定制客户端             |
-| [SS-ID](https://zutizi.com/ss-id)           | 20 | 100G 限制5设备, 可定制客户端                |
-| [猫熊网络](https://zutizi.com/maoxiong)         | 25 | 200G 限制4设备, 订阅记录, 原生, 家宽          |
+| [xlinkworld](https://zutizi.com/xlinkworld) | 20 | 100G 仅限邀请且购买时注册, 可定制客户端, 限个人3设备/团队 |
+| [忍者云(限老用户)](https://zutizi.com/renzhe)      | 39 | 100G 自定义邮箱, 限制5设备, 含家宽             |
+| [饿饭CC云](https://zutizi.com/efanapi)         | 30 | 100G 限制3设备, 定制客户端, 季付起, 支持U, 可按量   |
+| [花云](https://zutizi.com/huayun)             | 39 | 150G 购买时注册, 限个人, 支持U               |
+| [歪兔YToo](https://zutizi.com/y-too)          | 36 | 200G 购买时注册, 限个人/团队, 支持U            |
+| [MESL Cloud](https://zutizi.com/meslcloud)  | 24 | 100G 限制5设备/团队, 可定制客户端              |
+| [SS-ID](https://zutizi.com/ss-id)           | 20 | 100G 限制5设备, 可定制客户端                 |
+| [猫熊网络](https://zutizi.com/maoxiong)         | 25 | 200G 限制4设备, 订阅记录, 含家宽              |
+| [IPLC.VIP](https://zutizi.com/iplc)         | 40 | 200G 购买时注册, 限制4设备, 仅年付             |
+| [xipCloud](https://zutizi.com/xipcloud)     | 33 | 100G 购买时注册, 不限设备, 仅年付              |
 
 ## 2. 专线
 
@@ -35,44 +35,44 @@
 | [Gatern 班机 ](https://zutizi.com/gatern) | 24  | 120G 不限设备, 可定制客户端, 支持U           |
 | [immtele](https://zutizi.com/immtele)   | 43  | 500G 限制2IP, 季付起步, 可按量            |
 | [云翼网络](https://zutizi.com/yywl)         | 30  | 108G 限制4设备(限个人), 可定制客户端          |
-| [CTC 金龙鱼](https://zutizi.com/jinlongyu) | 60  | 100G 仅限邀请                        |
 | [TAG](https://zutizi.com/tagss)         | 114 | 500GB 限制10设备/团队, 可按量, 可定制客户端, 家宽 |
 | [悠兔机场](https://zutizi.com/youtujc)      | 35  | 150G 限制5设备, 倍率, 可定制客户端, 季付起      |
-| [TomatoCloud](https://tomatocloud.cc)   | 35  | 98G 仅限邀请, 高倍率游戏, 支持U             |
 | [boostqz](https://zutizi.com/boostqz)   | 43  | 200G 限制5设备, 季付起, 可定制客户端          |
+| [CTC 金龙鱼](https://zutizi.com/jinlongyu) | 60  | 100G 仅限邀请                        |
+| [TomatoCloud](https://tomatocloud.cc)   | 35  | 98G 仅限邀请, 高倍率游戏, 支持U             |
 
 ## 3. 匿名邮箱+支持U
 
 | 名称                                                  | 均月费        | 备注                          |
 |--------------------------------------------|---:|:------------------------|
+| [一枝红杏](https://zutizi.com/hongxingwangzhi)  | 9  | 100G 限制5设备, 自定义邮箱, 含家宽         |
 | [dawangidc](https://zutizi.com/dawangidc)   | 13 | 100G 购买时注册, 自定义邮箱, 不限设备        |
-| [一枝红杏](https://zutizi.com/hongxingwangzhi)  | 9  | 100G 限制5设备, 自定义邮箱              |
-| [猫熊网络](https://zutizi.com/maoxiong)         | 16 | 100G 试用, 限制2设备, 订阅记录           |
 | [魔戒](https://zutizi.com/mojie)              | 20 | 130G 不限设备, 按量计费, 可定制客户端        |
-| [我们所向往的](https://zutizi.com/wmsxwd)         | 15 | 160G 仅限邀请, 限3设备, 订阅记录          |
-| [快冲云](https://zutizi.com/kuaichongyun)      | 30 | 266G 不限设备, 可按量, 含家宽住宅原生        |
+| [猫熊网络](https://zutizi.com/maoxiong)         | 16 | 100G 试用, 限制2设备, 订阅记录           |
+| [快冲云](https://zutizi.com/kuaichongyun)      | 30 | 266G 不限设备, 可按量, 含家宽            |
 | [阿拉丁](https://zutizi.com/alading)           | 22 | 100G 限制5-10设备, 低倍率, Emby, 流量转结 |
 | [精灵学院](https://zutizi.com/jingling)         | 15 | 120G 可按量, 可定制客户端, 含家宽, Emby    |
 | [kitty network](https://zutizi.com/kittyfo) | 2  | 128G 不限设备                      |
+| [我们所向往的](https://zutizi.com/wmsxwd)         | 15 | 160G 仅限邀请, 限3设备, 订阅记录          |
 
 ## 4. 匿名邮箱
 
 | 名称                                             | 均月费      | 备注                |
 |--------------------------------------------|---:|:------------------------|
-| [搬瓦工官方 JMS](https://zutizi.com/jms)           | 70 | 1000G 不限设备, 支持Paypal            |
+| [搬瓦工官方 JMS](https://zutizi.com/jms)          | 70 | 1000G 不限设备, 支持Paypal            |
 | [忍者云](https://zutizi.com/renzhe)             | 12 | 100G 自定义邮箱, 限制3设备, 可按量          |
-| [WESTDATA 西数](https://zutizi.com/wd-gold)     | 20 | 200G 支持 proton, 限个人             |
+| [WESTDATA 西数](https://zutizi.com/wd-gold)    | 20 | 200G 支持 proton, 限个人             |
 | [次元链接](https://zutizi.com/2cy)               | 19 | 103G 支持 proton, 不限设备, 限速, 定制客户端 |
 | [番茄 v2 航线](https://zutizi.com/fanqie)        | 14 | 150G 自定义邮箱, 限制4设备               |
-| [AgentNEO](https://zutizi.com/agentneo)      | 33 | 150G 自定义邮箱, 限个人, 支持UDP, 自定规则    |
 | [sakuracat](https://zutizi.com/sakuracat)    | 11 | 150G 支持 proton, 限制3设备, 面向留学生    |
+| [AgentNEO](https://zutizi.com/agentneo)      | 33 | 150G 自定义邮箱, 限个人, 支持UDP, 自定规则    |
 | [Miaona](https://zutizi.com/miaona)          | 18 | 100G 自定义邮箱, 深港                  |
-| [Foo&Friends.](https://cjmy.xyz)             | 10 | 60G 仅限邀请, 限时订阅                  |
 | [prprCloud](https://zutizi.com/prpr)         | 15 | 120G 支持 proton, 不限设备(限个人)       |
 | [瑶瑶领先](https://zutizi.com/yyssr)             | 10 | 384G 自定义邮箱, 限制3设备, 倍率           |
 | [雨燕云](https://zutizi.com/yuyan)              | 14 | 158G 支持 proton, 阅后即焚, 限个人       |
 | [Infini Port](https://zutizi.com/infiniport) | 12 | 128G 支持 proton, 限个人             |
 | [XFLTD 养鸡场](https://zutizi.com/xfltd)        | 7  | 150G 支持 protonmail, 限制10设备      |
+| [Foo&Friends.](https://cjmy.xyz)             | 10 | 60G 仅限邀请, 限时订阅                  |
 
 ## 5. 支持U
 
@@ -104,9 +104,9 @@
 | [云海互联](https://zutizi.com/oceancloud)  | 20 | 200G 限制3-5设备, Emby, 可按量            |
 | [奇异云NCloud](https://zutizi.com/ncloud) | 10 | 1024G 限制3IP                        |
 | [7速云](https://zutizi.com/7sucloud)     | 20 | 200G 限制5设备(限个人), 可按量               |
-| [可可云](https://zutizi.com/cocoyun)      | 20 | 100G 限制2设备, 定制客户端                  |
 | [ByWave](https://zutizi.com/bywave)    | 30 | 150G 限制5设备, 可定制客户端, 可按量            |
 | [WUXX](https://zutizi.com/wuxx)        | 30 | 150G 限制3设备, 倍率, 可按量                |
+| [可可云](https://zutizi.com/cocoyun)      | 20 | 100G 限制2设备, 定制客户端                  |
 | [贝贝云](https://zutizi.com/beibei)       | 33 | 200G 限5设备(限个人), 支持UDP(非游戏), 可定制客户端 |
 | [奈思云](https://zutizi.com/naisii)       | 25 | 120G 限制5设备, esim, 可定制客户端           |
 | [CitrusLab](https://zutizi.com/cotota) | 12 | 80G 限制3设备, 定制客户端, 免流混淆, Emby       |
