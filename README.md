@@ -17,12 +17,12 @@
 |--------------------------------------------|---:|:------------------------|
 | [xlinkworld](https://zutizi.com/xlinkworld) | 20 | 100G 仅限邀请且购买时注册, 可定制客户端, 限个人3设备/团队 |
 | [忍者云(限老用户)](https://zutizi.com/renzhe)      | 39 | 100G 自定义邮箱, 限制5设备, 含家宽             |
-| [饿饭CC云](https://zutizi.com/efanapi)         | 30 | 100G 限制3设备, 定制客户端, 季付起, 支持U, 可按量   |
 | [花云](https://zutizi.com/huayun)             | 39 | 150G 购买时注册, 限个人, 支持U               |
 | [歪兔YToo](https://zutizi.com/y-too)          | 36 | 200G 购买时注册, 限个人/团队, 支持U            |
 | [MESL Cloud](https://zutizi.com/meslcloud)  | 24 | 100G 限制5设备/团队, 可定制客户端              |
 | [SS-ID](https://zutizi.com/ss-id)           | 20 | 100G 限制5设备, 可定制客户端                 |
 | [猫熊网络](https://zutizi.com/maoxiong)         | 25 | 200G 限制4设备, 订阅记录, 含家宽              |
+| [饿饭CC云](https://zutizi.com/efanapi)         | 30 | 100G 限制3设备, 定制客户端, 季付起, 支持U, 可按量   |
 | [IPLC.VIP](https://zutizi.com/iplc)         | 40 | 200G 购买时注册, 限制4设备, 仅年付             |
 | [xipCloud](https://zutizi.com/xipcloud)     | 33 | 100G 购买时注册, 不限设备, 仅年付              |
 
@@ -31,11 +31,11 @@
 | 名称                                             | 均月费      | 备注                |
 |--------------------------------------------|---:|:------------------------|
 | [Bitz Net ](https://zutizi.com/bitznet) | 23  | 80G 试用, 不限设备, 广东/上海专线, 限个人       |
-| [白月光 BYG](https://zutizi.com/bygcloud)  | 33  | 100G 限制5设备, 季付起                  |
 | [Gatern 班机 ](https://zutizi.com/gatern) | 24  | 120G 不限设备, 可定制客户端, 支持U           |
-| [immtele](https://zutizi.com/immtele)   | 43  | 500G 限制2IP, 季付起步, 可按量            |
 | [云翼网络](https://zutizi.com/yywl)         | 30  | 108G 限制4设备(限个人), 可定制客户端          |
 | [TAG](https://zutizi.com/tagss)         | 114 | 500GB 限制10设备/团队, 可按量, 可定制客户端, 家宽 |
+| [immtele](https://zutizi.com/immtele)   | 43  | 500G 限制2IP, 季付起步, 可按量            |
+| [白月光 BYG](https://zutizi.com/bygcloud)  | 33  | 100G 限制5设备, 季付起                  |
 | [悠兔机场](https://zutizi.com/youtujc)      | 35  | 150G 限制5设备, 倍率, 可定制客户端, 季付起      |
 | [boostqz](https://zutizi.com/boostqz)   | 43  | 200G 限制5设备, 季付起, 可定制客户端          |
 | [CTC 金龙鱼](https://zutizi.com/jinlongyu) | 60  | 100G 仅限邀请                        |
