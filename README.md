@@ -125,3 +125,5 @@
 **Android**: [ClashMetaForAndroid](https://github.com/MetaCubeX/ClashMetaForAndroid/releases) | [FlClash](https://github.com/concord-net/FlClash/releases) | [sing-box](https://github.com/SagerNet/sing-box/releases) | [v2rayNG](https://github.com/2dust/v2rayNG/releases) | [hiddify](https://github.com/hiddify/hiddify-app/releases)
 
 **iOS**(US区): [Shadowrocket](https://apps.apple.com/us/app/shadowrocket/id932747118) | [Stash](https://apps.apple.com/us/app/stash/id1596063349) | [Loon](https://apps.apple.com/us/app/loon/id1373567447) | [Quantumult X](https://apps.apple.com/us/app/quantumult-x/id1443988620) | [Surge 6](https://apps.apple.com/us/app/surge-6/id1442620678) | [sing-box MT](https://apps.apple.com/us/app/sing-box-mt/id6785326793)
+
+**OpenWrt**: [OpenClash](https://github.com/vernesong/OpenClash/releases) | [PassWall 2](https://github.com/Openwrt-Passwall/openwrt-passwall2/releases) | [Nikki](https://github.com/nikkinikki-org/OpenWrt-nikki/releases) | [HomeProxy](https://github.com/immortalwrt/homeproxy)
