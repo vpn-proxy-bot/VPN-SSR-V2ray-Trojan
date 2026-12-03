@@ -22,7 +22,9 @@
 | [MESL Cloud](https://zutizi.com/meslcloud)  | 24 | 100G 限制5设备/团队, 可定制客户端              |
 | [SS-ID](https://zutizi.com/ss-id)           | 20 | 100G 限制5设备, 可定制客户端                 |
 | [猫熊网络](https://zutizi.com/maoxiong)         | 25 | 200G 限制4设备, 订阅记录, 含家宽              |
+| [快冲云](https://zutizi.com/kuaichongyun)      | 52 | 50G 不限设备, 可按量, 含家宽, 广东专线           |
 | [饿饭CC云](https://zutizi.com/efanapi)         | 30 | 100G 限制3设备, 定制客户端, 季付起, 支持U, 可按量   |
+| [LinkCube](https://zutizi.com/linkcube)     | 15 | 100G 购买时注册, 限个人                    |
 | [IPLC.VIP](https://zutizi.com/iplc)         | 40 | 200G 购买时注册, 限制4设备, 仅年付             |
 | [xipCloud](https://zutizi.com/xipcloud)     | 33 | 100G 购买时注册, 不限设备, 仅年付              |
 
