@@ -22,7 +22,6 @@
 | [MESL Cloud](https://zutizi.com/meslcloud)  | 24 | 100G 限制5设备/团队, 可定制客户端, 季付起         |
 | [饿饭CC云](https://zutizi.com/efanapi)         | 30 | 100G 限制3设备, 支持U, 可按量, 季付起          |
 | [IPLC.VIP](https://zutizi.com/iplc)         | 40 | 200G 购买时注册, 限制4设备, 仅年付             |
-| [xipCloud](https://zutizi.com/xipcloud)     | 33 | 100G 购买时注册, 不限设备, 仅年付              |
 
 ## 2. 专线
 
@@ -62,7 +61,6 @@
 | [瑶瑶领先](https://zutizi.com/yyssr)             | 10 | 384G 自定义邮箱, 限制3设备, 倍率           |
 | [雨燕云](https://zutizi.com/yuyan)              | 14 | 158G 支持 proton, 阅后即焚, 限个人       |
 | [Infini Port](https://zutizi.com/infiniport) | 12 | 128G 支持 proton, 限个人             |
-| [XFLTD 养鸡场](https://zutizi.com/xfltd)        | 7  | 150G 支持 protonmail, 限制10设备      |
 | [次元链接](https://zutizi.com/2cy)               | 19 | 103G 支持 proton, 不限设备, 限速, 定制客户端 |
 | [Foo&Friends.](https://cjmy.xyz)             | 10 | 60G 仅限邀请, 限时订阅                  |
 
@@ -70,7 +68,6 @@
 
 | 名称                                             | 均月费      | 备注                |
 |--------------------------------------------|---:|:------------------------|
-| [GieGie Cloud](https://zutizi.com/giegie)       | 16 | 166G 限制5设备, 倍率    |
 | [大哥云](https://zutizi.com/dageyun)               | 20 | 100G              |
 | [Web3VPN ](https://zutizi.com/web3vpn)          | 25 | 200G 限制3IP, 定制客户端 |
 | [大机场 Big Airport](https://zutizi.com/dajichang) | 5  | 1024G 不限设备        |
@@ -83,27 +80,20 @@
 | [X-Air](https://zutizi.com/x-air)       | 31 | 150G 配置托管, 倍率   |
 | [夜煞云](https://zutizi.com/yeshayun)      | 10 | 138G 限个人, 定制客户端 |
 | [TaiShan](https://zutizi.com/taishan)   | 13 | 128G 可按量        |
-| [涩龙云](https://zutizi.com/selom)         | 20 | 250G 禁共享        |
 
 ## 7. 限制设备
 
 | 名称                                            | 均月费       | 备注                       |
 |--------------------------------------------|---:|:------------------------|
-| [赔钱机场](https://zutizi.com/pqjc)        | 2  | 100G 限制10设备, 可按量                   |
-| [一分机场](https://zutizi.com/yfjc)        | 2  | 100G 限制10设备, 可按量                   |
-| [云海互联](https://zutizi.com/oceancloud)  | 20 | 200G 限制3-5设备, Emby, 可按量            |
-| [奇异云NCloud](https://zutizi.com/ncloud) | 10 | 1024G 限制3IP                        |
-| [7速云](https://zutizi.com/7sucloud)     | 20 | 200G 限制5设备(限个人), 可按量               |
-| [ByWave](https://zutizi.com/bywave)    | 30 | 150G 限制5设备, 可定制客户端, 可按量            |
-| [WUXX](https://zutizi.com/wuxx)        | 30 | 150G 限制3设备, 倍率, 可按量                |
-| [可可云](https://zutizi.com/cocoyun)      | 20 | 100G 限制2设备, 定制客户端                  |
-| [贝贝云](https://zutizi.com/beibei)       | 33 | 200G 限5设备(限个人), 支持UDP(非游戏), 可定制客户端 |
-| [奈思云](https://zutizi.com/naisii)       | 25 | 120G 限制5设备, esim, 可定制客户端           |
-| [CitrusLab](https://zutizi.com/cotota) | 12 | 80G 限制3设备, 定制客户端, 免流混淆, Emby       |
+| [赔钱机场](https://zutizi.com/pqjc)        | 2  | 100G 限制10设备, 可按量             |
+| [一分机场](https://zutizi.com/yfjc)        | 2  | 100G 限制10设备, 可按量             |
+| [云海互联](https://zutizi.com/oceancloud)  | 20 | 200G 限制3-5设备, Emby, 可按量      |
+| [奇异云NCloud](https://zutizi.com/ncloud) | 10 | 1024G 限制3IP                  |
+| [CitrusLab](https://zutizi.com/cotota) | 12 | 80G 限制3设备, 定制客户端, 免流混淆, Emby |
 
 ## 邀请码
 
-如果邀请码失效，可以向 404ms#proton.me 发送不超过3个机场名称，我免费随机提供1个机场的邀请码。
+如果邀请码失效，可以向 404ms#proton.me 发送机场名称获取。
 
 ## 客户端下载
 
