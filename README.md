@@ -52,24 +52,22 @@
 
 | 名称                                             | 均月费      | 备注                |
 |--------------------------------------------|---:|:------------------------|
-| [搬瓦工官方 JMS](https://zutizi.com/jms)          | 70 | 1000G 不限设备, 支持Paypal            |
-| [忍者云](https://zutizi.com/renzhe)             | 12 | 100G 自定义邮箱, 限制3设备, 可按量          |
-| [WESTDATA 西数](https://zutizi.com/wd-gold)    | 20 | 200G 支持 proton, 限个人             |
-| [sakuracat](https://zutizi.com/sakuracat)    | 11 | 150G 支持 proton, 限制3设备, 面向留学生    |
-| [Miaona](https://zutizi.com/miaona)          | 18 | 100G 自定义邮箱, 深港                  |
-| [prprCloud](https://zutizi.com/prpr)         | 15 | 120G 支持 proton, 不限设备(限个人)       |
-| [瑶瑶领先](https://zutizi.com/yyssr)             | 10 | 384G 自定义邮箱, 限制3设备, 倍率           |
-| [雨燕云](https://zutizi.com/yuyan)              | 14 | 158G 支持 proton, 阅后即焚, 限个人       |
-| [Infini Port](https://zutizi.com/infiniport) | 12 | 128G 支持 proton, 限个人             |
-| [次元链接](https://zutizi.com/2cy)               | 19 | 103G 支持 proton, 不限设备, 限速, 定制客户端 |
-| [Foo&Friends.](https://cjmy.xyz)             | 10 | 60G 仅限邀请, 限时订阅                  |
+| [搬瓦工官方 JMS](https://zutizi.com/jms)       | 70 | 1000G 不限设备, 支持Paypal            |
+| [忍者云](https://zutizi.com/renzhe)          | 12 | 100G 自定义邮箱, 限制3设备, 可按量          |
+| [WESTDATA 西数](https://zutizi.com/wd-gold) | 20 | 200G 支持 proton, 限个人             |
+| [sakuracat](https://zutizi.com/sakuracat) | 11 | 150G 支持 proton, 限制3设备, 面向留学生    |
+| [Miaona](https://zutizi.com/miaona)       | 18 | 100G 自定义邮箱, 深港                  |
+| [prprCloud](https://zutizi.com/prpr)      | 15 | 120G 支持 proton, 不限设备(限个人)       |
+| [瑶瑶领先](https://zutizi.com/yyssr)          | 10 | 384G 自定义邮箱, 限制3设备, 倍率           |
+| [雨燕云](https://zutizi.com/yuyan)           | 14 | 158G 支持 proton, 阅后即焚, 限个人       |
+| [次元链接](https://zutizi.com/2cy)            | 19 | 103G 支持 proton, 不限设备, 限速, 定制客户端 |
+| [Foo&Friends.](https://cjmy.xyz)          | 10 | 60G 仅限邀请, 限时订阅                  |
 
 ## 5. 支持U
 
 | 名称                                             | 均月费      | 备注                |
 |--------------------------------------------|---:|:------------------------|
 | [大哥云](https://zutizi.com/dageyun)               | 20 | 100G              |
-| [Web3VPN ](https://zutizi.com/web3vpn)          | 25 | 200G 限制3IP, 定制客户端 |
 | [大机场 Big Airport](https://zutizi.com/dajichang) | 5  | 1024G 不限设备        |
 
 ## 6. 不限设备/未说明
